@@ -32,7 +32,7 @@ print("Total storage (MB):", total_MB)
 print("Approx. total storage (GB):", total_GB)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
-print("Total Backup size in KB :" , total_backup_in_KB)   
+
 print("Total Backup size in MB :" , total_backup_in_MB)         # Optional Challenge Solved here
 print("Total Backup size in GB :" , total_backup_in_GB)
 
