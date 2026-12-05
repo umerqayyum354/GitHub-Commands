@@ -14,20 +14,25 @@ upload_speed_mbps = float(input("Enter upload speed in Mbps: "))        # Upload
 
 number_of_backup_copies = int(input("Enter the required number of backup copies :"))
 
-total_MB = file_count * average_size_mb                 # Formula to find the total mega bytes
+
+total_MB = file_count * average_size_mb                               # Formula to find the total mega bytes
 total_GB = total_MB / 1024
+total_KB = total_MB * 1024             
 total_megabits = total_MB * 8                               # because 1 megabit = 1 mega byte * 8
 transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
+total_backup_in_KB = number_of_backup_copies * total_KB
 total_backup_in_MB = number_of_backup_copies * total_MB
 total_backup_in_GB = total_backup_in_MB / 1024
 
 #Ouput Display :
 print("Student:", student_name)
+print("Approx. Total storage (KB):", total_KB)
 print("Total storage (MB):", total_MB)
 print("Approx. total storage (GB):", total_GB)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
+print("Total Backup size in KB :" , total_backup_in_KB) 
 print("Total Backup size in MB :" , total_backup_in_MB)         # Optional Challenge Solved here
 print("Total Backup size in GB :" , total_backup_in_GB)
 
