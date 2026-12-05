@@ -1,4 +1,4 @@
-# Digital File Storage & Transfer Estimator
+# Storage Estimator - Main Version
 
 ## Purpose
 
@@ -16,14 +16,14 @@ The program was written for CS-117 Lab 10 (Computational Thinking & Python Funda
 
 ## How It Works
 
-| Quantity | Formula |
-| --- | --- |
-| Total storage (MB) | files x average size |
-| Total storage (GB) | MB / 1024 |
-| Total size in megabits | MB x 8 (1 byte = 8 bits) |
+| Quantity                | Formula                        |
+| ----------------------- | ------------------------------ |
+| Total storage (MB)      | files x average size           |
+| Total storage (GB)      | MB / 1024                      |
+| Total size in megabits  | MB x 8 (1 byte = 8 bits)       |
 | Transfer time (seconds) | megabits / upload speed (Mbps) |
-| Transfer time (minutes) | seconds / 60 |
-| Total backup size | backup copies x total storage |
+| Transfer time (minutes) | seconds / 60                   |
+| Total backup size       | backup copies x total storage  |
 
 The transfer time is an ideal estimate. It assumes the full upload speed is available and ignores network delays.
 
