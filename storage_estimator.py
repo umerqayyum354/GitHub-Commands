@@ -26,13 +26,14 @@ total_backup_in_MB = number_of_backup_copies * total_MB
 total_backup_in_GB = total_backup_in_MB / 1024
 
 #Ouput Display :
+
 print("Student:", student_name)
 print("Approx. Total storage (KB):", total_KB)
 print("Total storage (MB):", total_MB)
 print("Approx. total storage (GB):", total_GB)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
-print("Total Backup size in KB :" , total_backup_in_KB) 
+print("Total Backup size in KB :" , total_backup_in_KB)         # Output in form of KB : the issue of the reviewer
 print("Total Backup size in MB :" , total_backup_in_MB)         # Optional Challenge Solved here
 print("Total Backup size in GB :" , total_backup_in_GB)
 
