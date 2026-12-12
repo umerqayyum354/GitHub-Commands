@@ -37,4 +37,21 @@ print("Total Backup size in KB :" , total_backup_in_KB)         # Output in form
 print("Total Backup size in MB :" , total_backup_in_MB)         # Optional Challenge Solved here
 print("Total Backup size in GB :" , total_backup_in_GB)
 
+# Lab 12: decision logic
+available_gb = float(input("Enter available storage in GB: "))
+
+if total_GB <= available_gb:
+    print("Storage result: FITS")
+    print("Remaining GB:", round(available_gb - total_GB, 2))
+else:
+    print("Storage result: DOES NOT FIT")
+    print("Shortfall GB:", round(total_GB - available_gb, 2))
+
+if transfer_seconds < 60:
+    print("Transfer category: short")
+elif transfer_seconds <= 600:
+    print("Transfer category: moderate")
+else:
+    print("Transfer category: long")
+
 
